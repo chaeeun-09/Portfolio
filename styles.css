@@ -508,3 +508,20 @@ figcaption .v { font-size: var(--fs-cap); color: var(--ink-2); }
 @media print, screen and (min-width: 761px) {
   .main { align-content: center; }
 }
+
+/* 21 · 수상 · 기타 프로젝트 */
+.p21 .etc { grid-column: 1 / span 8; }
+.p21 .awards { grid-column: 10 / span 3; }
+.p21 .etc-t { width: 100%; border-collapse: collapse; font-size: var(--fs-cap); line-height: 1.5; }
+.p21 .etc-t th { text-align: left; font-weight: 500; font-size: 12px; color: var(--ink-3); padding: 8px 10px 8px 0; border-top: 1px solid var(--navy); border-bottom: 1px solid var(--rule); }
+.p21 .etc-t td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-2); }
+.p21 .etc-t td b { display: block; color: var(--navy); font-weight: 600; font-size: 15px; }
+.p21 .etc-t .what { font-size: 13px; color: var(--ink-3); }
+.p21 .etc-t .d { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--ink-3); width: 96px; }
+.p21 .etc-t .role { display: block; font-size: 12px; color: var(--ink-3); letter-spacing: .02em; }
+.p21 .etc-t .aw { white-space: nowrap; color: var(--navy); font-weight: 600; text-align: right; padding-right: 0; }
+.p21 .aw-l { list-style: none; border-top: 1px solid var(--navy); font-size: var(--fs-cap); }
+.p21 .aw-l li { display: grid; grid-template-columns: 40px 1fr auto; column-gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--rule); line-height: 1.45; }
+.p21 .aw-l .y { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.p21 .aw-l .g { font-weight: 600; color: var(--navy); white-space: nowrap; }
+@media screen and (max-width: 760px) { .p21 .etc-t .d { width: auto; } }
