@@ -1,6 +1,6 @@
 // 박채은 PM 포트폴리오 — 화면 축소, 페이지 이동, 이미지 교체 슬롯
 (() => {
-  const TOTAL = 20;
+  const TOTAL = 21;
   const PAGE_W = 1440;
   const frames = [...document.querySelectorAll('.page-frame')];
   const built = new Set(frames.map(f => f.id));
